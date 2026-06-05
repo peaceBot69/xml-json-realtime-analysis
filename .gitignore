@@ -1,0 +1,22 @@
+# Environments
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+
+# Logs
+logs/*
+!logs/.gitkeep
+
+# Data and Database
+data/earthquake.db
+data/plots/*
+!data/plots/.gitkeep
+
+# OS files
+.DS_Store        ← Mac junk file
+Thumbs.db        ← Windows junk file
+
+# Security
+.env

@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xs:schema xmlns:xs="http://www.w3.org/2001/XMLSchema"
+           xmlns:atom="http://www.w3.org/2005/Atom"
+           xmlns:georss="http://www.georss.org/georss"
+           xmlns:eq="http://earthquake.usgs.gov/rss"
+           elementFormDefault="qualified">
+
+  <!-- Root feed element -->
+  <xs:element name="feed">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element name="title"   type="xs:string"/>
+        <xs:element name="updated" type="xs:string"/>
+        <xs:element name="id"      type="xs:anyURI"/>
+        <xs:element name="entry"   type="EntryType" minOccurs="0" maxOccurs="unbounded"/>
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+
+  <!-- Entry type -->
+  <xs:complexType name="EntryType">
+    <xs:sequence>
+      <xs:element name="id"        type="xs:string"/>
+      <xs:element name="title"     type="xs:string"/>
+      <xs:element name="updated"   type="xs:string"/>
+      <xs:element name="magnitude" type="xs:decimal"  minOccurs="0"/>
+      <xs:element name="point"     type="xs:string"   minOccurs="0"/>
+      <xs:element name="elev"      type="xs:decimal"  minOccurs="0"/>
+      <xs:element name="magtype"   type="xs:string"   minOccurs="0"/>
+      <xs:element name="status"    type="StatusType"  minOccurs="0"/>
+      <xs:element name="tsunami"   type="xs:integer"  minOccurs="0"/>
+      <xs:element name="alert"     type="AlertType"   minOccurs="0"/>
+    </xs:sequence>
+  </xs:complexType>
+
+  <!-- Allowed status values -->
+  <xs:simpleType name="StatusType">
+    <xs:restriction base="xs:string">
+      <xs:enumeration value="automatic"/>
+      <xs:enumeration value="reviewed"/>
+      <xs:enumeration value="deleted"/>
+    </xs:restriction>
+  </xs:simpleType>
+
+  <!-- Allowed alert values -->
+  <xs:simpleType name="AlertType">
+    <xs:restriction base="xs:string">
+      <xs:enumeration value="green"/>
+      <xs:enumeration value="yellow"/>
+      <xs:enumeration value="orange"/>
+      <xs:enumeration value="red"/>
+    </xs:restriction>
+  </xs:simpleType>
+
+</xs:schema>

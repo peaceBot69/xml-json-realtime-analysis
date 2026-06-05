@@ -1,0 +1,235 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom"
+      xmlns:georss="http://www.georss.org/georss"
+      xmlns:eq="http://earthquake.usgs.gov/rss">
+
+  <title>USGS All Earthquakes, Past Hour</title>
+  <updated>2024-03-21T10:30:00Z</updated>
+  <author>
+    <name>U.S. Geological Survey</name>
+    <uri>https://earthquake.usgs.gov/</uri>
+  </author>
+  <id>https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_hour.atom</id>
+  <link rel="self" href="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_hour.atom"/>
+
+  <entry>
+    <id>https://earthquake.usgs.gov/earthquakes/eventpage/pr2024001001</id>
+    <title>M 2.5 - 15km NE of Indios, Puerto Rico</title>
+    <updated>2024-03-21T10:03:20Z</updated>
+    <link rel="alternate" type="text/html"
+          href="https://earthquake.usgs.gov/earthquakes/eventpage/pr2024001001"/>
+    <summary type="html">
+      &lt;p&gt;Magnitude: 2.5&lt;/p&gt;
+      &lt;p&gt;Depth: 10.0 km&lt;/p&gt;
+      &lt;p&gt;Time: 2024-03-21T10:01:40Z&lt;/p&gt;
+    </summary>
+    <georss:point>18.2 -66.6</georss:point>
+    <georss:elev>-10000</georss:elev>
+    <eq:magnitude>2.5</eq:magnitude>
+    <eq:depth>10.0</eq:depth>
+    <eq:magtype>md</eq:magtype>
+    <eq:status>automatic</eq:status>
+    <eq:tsunami>0</eq:tsunami>
+    <eq:alert></eq:alert>
+    <category label="Age" term="Past Hour"/>
+  </entry>
+
+  <entry>
+    <id>https://earthquake.usgs.gov/earthquakes/eventpage/hv2024001002</id>
+    <title>M 3.1 - 5km SW of Volcano, Hawaii</title>
+    <updated>2024-03-21T10:05:00Z</updated>
+    <link rel="alternate" type="text/html"
+          href="https://earthquake.usgs.gov/earthquakes/eventpage/hv2024001002"/>
+    <summary type="html">
+      &lt;p&gt;Magnitude: 3.1&lt;/p&gt;
+      &lt;p&gt;Depth: 5.0 km&lt;/p&gt;
+      &lt;p&gt;Time: 2024-03-21T10:03:20Z&lt;/p&gt;
+    </summary>
+    <georss:point>19.4 -155.2</georss:point>
+    <georss:elev>-5000</georss:elev>
+    <eq:magnitude>3.1</eq:magnitude>
+    <eq:depth>5.0</eq:depth>
+    <eq:magtype>ml</eq:magtype>
+    <eq:status>reviewed</eq:status>
+    <eq:tsunami>0</eq:tsunami>
+    <eq:alert></eq:alert>
+    <category label="Age" term="Past Hour"/>
+  </entry>
+
+  <entry>
+    <id>https://earthquake.usgs.gov/earthquakes/eventpage/us2024001003</id>
+    <title>M 5.8 - 100km E of Arica, Chile</title>
+    <updated>2024-03-21T10:06:40Z</updated>
+    <link rel="alternate" type="text/html"
+          href="https://earthquake.usgs.gov/earthquakes/eventpage/us2024001003"/>
+    <summary type="html">
+      &lt;p&gt;Magnitude: 5.8&lt;/p&gt;
+      &lt;p&gt;Depth: 80.0 km&lt;/p&gt;
+      &lt;p&gt;Time: 2024-03-21T10:05:00Z&lt;/p&gt;
+    </summary>
+    <georss:point>-18.5 -68.2</georss:point>
+    <georss:elev>-80000</georss:elev>
+    <eq:magnitude>5.8</eq:magnitude>
+    <eq:depth>80.0</eq:depth>
+    <eq:magtype>mww</eq:magtype>
+    <eq:status>reviewed</eq:status>
+    <eq:tsunami>0</eq:tsunami>
+    <eq:alert>green</eq:alert>
+    <category label="Age" term="Past Hour"/>
+  </entry>
+
+  <entry>
+    <id>https://earthquake.usgs.gov/earthquakes/eventpage/nc2024001004</id>
+    <title>M 1.2 - 10km N of Cobb, CA</title>
+    <updated>2024-03-21T10:08:20Z</updated>
+    <link rel="alternate" type="text/html"
+          href="https://earthquake.usgs.gov/earthquakes/eventpage/nc2024001004"/>
+    <summary type="html">
+      &lt;p&gt;Magnitude: 1.2&lt;/p&gt;
+      &lt;p&gt;Depth: 3.0 km&lt;/p&gt;
+      &lt;p&gt;Time: 2024-03-21T10:06:40Z&lt;/p&gt;
+    </summary>
+    <georss:point>38.8 -122.7</georss:point>
+    <georss:elev>-3000</georss:elev>
+    <eq:magnitude>1.2</eq:magnitude>
+    <eq:depth>3.0</eq:depth>
+    <eq:magtype>md</eq:magtype>
+    <eq:status>automatic</eq:status>
+    <eq:tsunami>0</eq:tsunami>
+    <eq:alert></eq:alert>
+    <category label="Age" term="Past Hour"/>
+  </entry>
+
+  <entry>
+    <id>https://earthquake.usgs.gov/earthquakes/eventpage/ak2024001005</id>
+    <title>M 4.3 - 50km S of Kodiak, Alaska</title>
+    <updated>2024-03-21T10:10:00Z</updated>
+    <link rel="alternate" type="text/html"
+          href="https://earthquake.usgs.gov/earthquakes/eventpage/ak2024001005"/>
+    <summary type="html">
+      &lt;p&gt;Magnitude: 4.3&lt;/p&gt;
+      &lt;p&gt;Depth: 25.0 km&lt;/p&gt;
+      &lt;p&gt;Time: 2024-03-21T10:08:20Z&lt;/p&gt;
+    </summary>
+    <georss:point>57.4 -152.4</georss:point>
+    <georss:elev>-25000</georss:elev>
+    <eq:magnitude>4.3</eq:magnitude>
+    <eq:depth>25.0</eq:depth>
+    <eq:magtype>ml</eq:magtype>
+    <eq:status>automatic</eq:status>
+    <eq:tsunami>0</eq:tsunami>
+    <eq:alert></eq:alert>
+    <category label="Age" term="Past Hour"/>
+  </entry>
+
+  <entry>
+    <id>https://earthquake.usgs.gov/earthquakes/eventpage/us2024001006</id>
+    <title>M 6.4 - 200km W of Eureka, CA</title>
+    <updated>2024-03-21T10:11:40Z</updated>
+    <link rel="alternate" type="text/html"
+          href="https://earthquake.usgs.gov/earthquakes/eventpage/us2024001006"/>
+    <summary type="html">
+      &lt;p&gt;Magnitude: 6.4&lt;/p&gt;
+      &lt;p&gt;Depth: 10.0 km&lt;/p&gt;
+      &lt;p&gt;Time: 2024-03-21T10:10:00Z&lt;/p&gt;
+    </summary>
+    <georss:point>40.5 -126.0</georss:point>
+    <georss:elev>-10000</georss:elev>
+    <eq:magnitude>6.4</eq:magnitude>
+    <eq:depth>10.0</eq:depth>
+    <eq:magtype>mww</eq:magtype>
+    <eq:status>reviewed</eq:status>
+    <eq:tsunami>1</eq:tsunami>
+    <eq:alert>yellow</eq:alert>
+    <category label="Age" term="Past Hour"/>
+  </entry>
+
+  <entry>
+    <id>https://earthquake.usgs.gov/earthquakes/eventpage/nc2024001007</id>
+    <title>M 0.9 - 3km NW of The Geysers, CA</title>
+    <updated>2024-03-21T10:13:20Z</updated>
+    <link rel="alternate" type="text/html"
+          href="https://earthquake.usgs.gov/earthquakes/eventpage/nc2024001007"/>
+    <summary type="html">
+      &lt;p&gt;Magnitude: 0.9&lt;/p&gt;
+      &lt;p&gt;Depth: 2.0 km&lt;/p&gt;
+      &lt;p&gt;Time: 2024-03-21T10:11:40Z&lt;/p&gt;
+    </summary>
+    <georss:point>38.8 -122.8</georss:point>
+    <georss:elev>-2000</georss:elev>
+    <eq:magnitude>0.9</eq:magnitude>
+    <eq:depth>2.0</eq:depth>
+    <eq:magtype>md</eq:magtype>
+    <eq:status>automatic</eq:status>
+    <eq:tsunami>0</eq:tsunami>
+    <eq:alert></eq:alert>
+    <category label="Age" term="Past Hour"/>
+  </entry>
+
+  <entry>
+    <id>https://earthquake.usgs.gov/earthquakes/eventpage/hv2024001008</id>
+    <title>M 3.7 - 25km NE of Pahala, Hawaii</title>
+    <updated>2024-03-21T10:15:00Z</updated>
+    <link rel="alternate" type="text/html"
+          href="https://earthquake.usgs.gov/earthquakes/eventpage/hv2024001008"/>
+    <summary type="html">
+      &lt;p&gt;Magnitude: 3.7&lt;/p&gt;
+      &lt;p&gt;Depth: 35.0 km&lt;/p&gt;
+      &lt;p&gt;Time: 2024-03-21T10:13:20Z&lt;/p&gt;
+    </summary>
+    <georss:point>19.3 -155.4</georss:point>
+    <georss:elev>-35000</georss:elev>
+    <eq:magnitude>3.7</eq:magnitude>
+    <eq:depth>35.0</eq:depth>
+    <eq:magtype>ml</eq:magtype>
+    <eq:status>reviewed</eq:status>
+    <eq:tsunami>0</eq:tsunami>
+    <eq:alert></eq:alert>
+    <category label="Age" term="Past Hour"/>
+  </entry>
+
+  <entry>
+    <id>https://earthquake.usgs.gov/earthquakes/eventpage/nc2024001009</id>
+    <title>M 2.1 - 8km SW of Mammoth Lakes, CA</title>
+    <updated>2024-03-21T10:16:40Z</updated>
+    <link rel="alternate" type="text/html"
+          href="https://earthquake.usgs.gov/earthquakes/eventpage/nc2024001009"/>
+    <summary type="html">
+      &lt;p&gt;Magnitude: 2.1&lt;/p&gt;
+      &lt;p&gt;Depth: 8.0 km&lt;/p&gt;
+      &lt;p&gt;Time: 2024-03-21T10:15:00Z&lt;/p&gt;
+    </summary>
+    <georss:point>37.6 -119.0</georss:point>
+    <georss:elev>-8000</georss:elev>
+    <eq:magnitude>2.1</eq:magnitude>
+    <eq:depth>8.0</eq:depth>
+    <eq:magtype>md</eq:magtype>
+    <eq:status>automatic</eq:status>
+    <eq:tsunami>0</eq:tsunami>
+    <eq:alert></eq:alert>
+    <category label="Age" term="Past Hour"/>
+  </entry>
+
+  <entry>
+    <id>https://earthquake.usgs.gov/earthquakes/eventpage/us2024001010</id>
+    <title>M 7.2 - Region of Tonga Islands</title>
+    <updated>2024-03-21T10:18:20Z</updated>
+    <link rel="alternate" type="text/html"
+          href="https://earthquake.usgs.gov/earthquakes/eventpage/us2024001010"/>
+    <summary type="html">
+      &lt;p&gt;Magnitude: 7.2&lt;/p&gt;
+      &lt;p&gt;Depth: 35.0 km&lt;/p&gt;
+      &lt;p&gt;Time: 2024-03-21T10:16:40Z&lt;/p&gt;
+    </summary>
+    <georss:point>-20.1 -175.3</georss:point>
+    <georss:elev>-35000</georss:elev>
+    <eq:magnitude>7.2</eq:magnitude>
+    <eq:depth>35.0</eq:depth>
+    <eq:magtype>mww</eq:magtype>
+    <eq:status>reviewed</eq:status>
+    <eq:tsunami>1</eq:tsunami>
+    <eq:alert>orange</eq:alert>
+    <category label="Age" term="Past Hour"/>
+  </entry>
+
+</feed>
